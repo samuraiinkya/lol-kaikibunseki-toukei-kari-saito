@@ -1,1 +1,262 @@
-[{"win": 1, "durSec": 2105, "k": 4, "d": 1, "a": 12, "kp": 47, "dmgDealt": 13597, "dmgTaken": 33684, "ctrlWards": 24, "wardsPlaced": 52, "wardsKilled": 13, "cs": 33, "gold": 11202, "champ": "ポッピー"}, {"win": 1, "durSec": 1613, "k": 0, "d": 6, "a": 16, "kp": 41, "dmgDealt": 5468, "dmgTaken": 19856, "ctrlWards": 14, "wardsPlaced": 31, "wardsKilled": 8, "cs": 33, "gold": 8332, "champ": "ラカン"}, {"win": 1, "durSec": 1670, "k": 3, "d": 3, "a": 15, "kp": 69, "dmgDealt": 11477, "dmgTaken": 15039, "ctrlWards": 21, "wardsPlaced": 31, "wardsKilled": 12, "cs": 30, "gold": 9471, "champ": "パイク"}, {"win": 0, "durSec": 954, "k": 0, "d": 5, "a": 1, "kp": 17, "dmgDealt": 4613, "dmgTaken": 12081, "ctrlWards": 16, "wardsPlaced": 18, "wardsKilled": 5, "cs": 15, "gold": 3693, "champ": "バード"}, {"win": 1, "durSec": 1696, "k": 3, "d": 2, "a": 11, "kp": 50, "dmgDealt": 11112, "dmgTaken": 15761, "ctrlWards": 18, "wardsPlaced": 38, "wardsKilled": 9, "cs": 27, "gold": 9794, "champ": "パンテオン"}, {"win": 1, "durSec": 1514, "k": 8, "d": 5, "a": 10, "kp": 46, "dmgDealt": 19131, "dmgTaken": 15847, "ctrlWards": 0, "wardsPlaced": 5, "wardsKilled": 2, "cs": 162, "gold": 11360, "champ": "ジン"}, {"win": 0, "durSec": 1305, "k": 4, "d": 6, "a": 1, "kp": 45, "dmgDealt": 8881, "dmgTaken": 15101, "ctrlWards": 0, "wardsPlaced": 6, "wardsKilled": 0, "cs": 142, "gold": 7957, "champ": "ジン"}, {"win": 0, "durSec": 935, "k": 0, "d": 2, "a": 1, "kp": 17, "dmgDealt": 3823, "dmgTaken": 9477, "ctrlWards": 6, "wardsPlaced": 15, "wardsKilled": 6, "cs": 18, "gold": 3719, "champ": "バード"}, {"win": 1, "durSec": 2015, "k": 0, "d": 6, "a": 16, "kp": 40, "dmgDealt": 5105, "dmgTaken": 29649, "ctrlWards": 16, "wardsPlaced": 40, "wardsKilled": 9, "cs": 35, "gold": 9267, "champ": "スレッシュ"}, {"win": 0, "durSec": 1657, "k": 1, "d": 9, "a": 1, "kp": 18, "dmgDealt": 12714, "dmgTaken": 18899, "ctrlWards": 0, "wardsPlaced": 5, "wardsKilled": 2, "cs": 184, "gold": 8758, "champ": "ケイトリン"}, {"win": 0, "durSec": 1649, "k": 4, "d": 7, "a": 15, "kp": 61, "dmgDealt": 27370, "dmgTaken": 22946, "ctrlWards": 0, "wardsPlaced": 1, "wardsKilled": 1, "cs": 186, "gold": 11404, "champ": "アフェリオス"}, {"win": 1, "durSec": 2142, "k": 6, "d": 3, "a": 17, "kp": 77, "dmgDealt": 39323, "dmgTaken": 73807, "ctrlWards": 3, "wardsPlaced": 7, "wardsKilled": 5, "cs": 211, "gold": 15621, "champ": "タム・ケンチ"}, {"win": 1, "durSec": 1358, "k": 5, "d": 6, "a": 6, "kp": 44, "dmgDealt": 12839, "dmgTaken": 13752, "ctrlWards": 0, "wardsPlaced": 5, "wardsKilled": 1, "cs": 152, "gold": 9119, "champ": "ビクター"}, {"win": 1, "durSec": 2077, "k": 2, "d": 9, "a": 11, "kp": 38, "dmgDealt": 15081, "dmgTaken": 32945, "ctrlWards": 19, "wardsPlaced": 35, "wardsKilled": 12, "cs": 29, "gold": 9995, "champ": "カミール"}, {"win": 0, "durSec": 1972, "k": 5, "d": 11, "a": 12, "kp": 57, "dmgDealt": 19259, "dmgTaken": 37273, "ctrlWards": 15, "wardsPlaced": 39, "wardsKilled": 11, "cs": 20, "gold": 10163, "champ": "カミール"}, {"win": 1, "durSec": 1684, "k": 5, "d": 5, "a": 15, "kp": 51, "dmgDealt": 14137, "dmgTaken": 19848, "ctrlWards": 19, "wardsPlaced": 33, "wardsKilled": 9, "cs": 27, "gold": 10594, "champ": "パイク"}, {"win": 0, "durSec": 1588, "k": 0, "d": 9, "a": 1, "kp": 8, "dmgDealt": 5525, "dmgTaken": 21775, "ctrlWards": 15, "wardsPlaced": 37, "wardsKilled": 4, "cs": 24, "gold": 5973, "champ": "レル"}, {"win": 0, "durSec": 1628, "k": 1, "d": 6, "a": 7, "kp": 57, "dmgDealt": 10279, "dmgTaken": 24519, "ctrlWards": 14, "wardsPlaced": 31, "wardsKilled": 5, "cs": 16, "gold": 7096, "champ": "バード"}, {"win": 0, "durSec": 1892, "k": 3, "d": 12, "a": 4, "kp": 24, "dmgDealt": 23217, "dmgTaken": 29831, "ctrlWards": 0, "wardsPlaced": 9, "wardsKilled": 2, "cs": 195, "gold": 11127, "champ": "ユナラ"}, {"win": 1, "durSec": 1823, "k": 10, "d": 10, "a": 10, "kp": 43, "dmgDealt": 22715, "dmgTaken": 23636, "ctrlWards": 0, "wardsPlaced": 7, "wardsKilled": 1, "cs": 209, "gold": 14501, "champ": "ジン"}, {"win": 0, "durSec": 1748, "k": 2, "d": 7, "a": 6, "kp": 73, "dmgDealt": 5028, "dmgTaken": 24050, "ctrlWards": 18, "wardsPlaced": 35, "wardsKilled": 10, "cs": 28, "gold": 7495, "champ": "ブラウム"}, {"win": 1, "durSec": 2078, "k": 1, "d": 2, "a": 9, "kp": 30, "dmgDealt": 18120, "dmgTaken": 67062, "ctrlWards": 6, "wardsPlaced": 6, "wardsKilled": 8, "cs": 170, "gold": 11206, "champ": "タム・ケンチ"}, {"win": 1, "durSec": 1909, "k": 5, "d": 7, "a": 13, "kp": 53, "dmgDealt": 20031, "dmgTaken": 51700, "ctrlWards": 17, "wardsPlaced": 41, "wardsKilled": 8, "cs": 31, "gold": 10333, "champ": "タム・ケンチ"}, {"win": 1, "durSec": 2030, "k": 3, "d": 8, "a": 32, "kp": 70, "dmgDealt": 17088, "dmgTaken": 35040, "ctrlWards": 27, "wardsPlaced": 59, "wardsKilled": 6, "cs": 26, "gold": 11616, "champ": "バード"}, {"win": 0, "durSec": 2131, "k": 3, "d": 12, "a": 16, "kp": 59, "dmgDealt": 24547, "dmgTaken": 28913, "ctrlWards": 1, "wardsPlaced": 8, "wardsKilled": 4, "cs": 192, "gold": 12223, "champ": "セラフィーン"}, {"win": 0, "durSec": 1799, "k": 2, "d": 9, "a": 11, "kp": 42, "dmgDealt": 21008, "dmgTaken": 20394, "ctrlWards": 1, "wardsPlaced": 8, "wardsKilled": 3, "cs": 201, "gold": 10475, "champ": "ビクター"}, {"win": 1, "durSec": 1749, "k": 3, "d": 4, "a": 21, "kp": 63, "dmgDealt": 26529, "dmgTaken": 19282, "ctrlWards": 2, "wardsPlaced": 6, "wardsKilled": 4, "cs": 177, "gold": 11393, "champ": "セラフィーン"}, {"win": 1, "durSec": 1414, "k": 1, "d": 2, "a": 11, "kp": 43, "dmgDealt": 6110, "dmgTaken": 12694, "ctrlWards": 7, "wardsPlaced": 28, "wardsKilled": 4, "cs": 19, "gold": 6373, "champ": "ノーチラス"}, {"win": 1, "durSec": 1716, "k": 10, "d": 8, "a": 12, "kp": 61, "dmgDealt": 33813, "dmgTaken": 22991, "ctrlWards": 0, "wardsPlaced": 7, "wardsKilled": 2, "cs": 194, "gold": 14061, "champ": "ビクター"}, {"win": 0, "durSec": 2413, "k": 0, "d": 10, "a": 12, "kp": 34, "dmgDealt": 29382, "dmgTaken": 47579, "ctrlWards": 1, "wardsPlaced": 9, "wardsKilled": 1, "cs": 256, "gold": 13411, "champ": "ブラッドミア"}, {"win": 1, "durSec": 1806, "k": 1, "d": 6, "a": 19, "kp": 69, "dmgDealt": 7360, "dmgTaken": 21399, "ctrlWards": 16, "wardsPlaced": 42, "wardsKilled": 9, "cs": 25, "gold": 8679, "champ": "ミリオ"}, {"win": 0, "durSec": 1652, "k": 0, "d": 6, "a": 7, "kp": 70, "dmgDealt": 10778, "dmgTaken": 20071, "ctrlWards": 10, "wardsPlaced": 27, "wardsKilled": 9, "cs": 46, "gold": 7276, "champ": "セラフィーン"}, {"win": 1, "durSec": 1476, "k": 5, "d": 3, "a": 4, "kp": 28, "dmgDealt": 12017, "dmgTaken": 32551, "ctrlWards": 1, "wardsPlaced": 7, "wardsKilled": 2, "cs": 137, "gold": 9019, "champ": "タム・ケンチ"}, {"win": 1, "durSec": 1285, "k": 8, "d": 2, "a": 8, "kp": 55, "dmgDealt": 13261, "dmgTaken": 12649, "ctrlWards": 2, "wardsPlaced": 7, "wardsKilled": 2, "cs": 143, "gold": 10193, "champ": "セラフィーン"}, {"win": 1, "durSec": 1702, "k": 13, "d": 2, "a": 11, "kp": 80, "dmgDealt": 29250, "dmgTaken": 31788, "ctrlWards": 0, "wardsPlaced": 10, "wardsKilled": 4, "cs": 192, "gold": 13856, "champ": "ブラッドミア"}, {"win": 1, "durSec": 1890, "k": 5, "d": 3, "a": 11, "kp": 44, "dmgDealt": 19381, "dmgTaken": 19081, "ctrlWards": 2, "wardsPlaced": 10, "wardsKilled": 1, "cs": 197, "gold": 12051, "champ": "セラフィーン"}, {"win": 0, "durSec": 2326, "k": 14, "d": 9, "a": 13, "kp": 79, "dmgDealt": 63602, "dmgTaken": 31756, "ctrlWards": 2, "wardsPlaced": 10, "wardsKilled": 0, "cs": 238, "gold": 19357, "champ": "セラフィーン"}, {"win": 1, "durSec": 2070, "k": 2, "d": 5, "a": 17, "kp": 66, "dmgDealt": 10110, "dmgTaken": 21979, "ctrlWards": 22, "wardsPlaced": 43, "wardsKilled": 10, "cs": 28, "gold": 9727, "champ": "レル"}, {"win": 1, "durSec": 2170, "k": 7, "d": 2, "a": 7, "kp": 48, "dmgDealt": 20588, "dmgTaken": 66117, "ctrlWards": 4, "wardsPlaced": 9, "wardsKilled": 4, "cs": 212, "gold": 15147, "champ": "タム・ケンチ"}, {"win": 1, "durSec": 912, "k": 3, "d": 0, "a": 4, "kp": 37, "dmgDealt": 5084, "dmgTaken": 5894, "ctrlWards": 0, "wardsPlaced": 3, "wardsKilled": 1, "cs": 115, "gold": 6552, "champ": "シンドラ"}, {"win": 1, "durSec": 1952, "k": 10, "d": 6, "a": 9, "kp": 49, "dmgDealt": 42532, "dmgTaken": 25830, "ctrlWards": 0, "wardsPlaced": 7, "wardsKilled": 5, "cs": 226, "gold": 15658, "champ": "ケイトリン"}, {"win": 0, "durSec": 2221, "k": 8, "d": 10, "a": 15, "kp": 57, "dmgDealt": 33947, "dmgTaken": 34856, "ctrlWards": 1, "wardsPlaced": 9, "wardsKilled": 4, "cs": 268, "gold": 17862, "champ": "ゼリ"}, {"win": 1, "durSec": 1335, "k": 5, "d": 2, "a": 7, "kp": 31, "dmgDealt": 12118, "dmgTaken": 25041, "ctrlWards": 1, "wardsPlaced": 2, "wardsKilled": 0, "cs": 126, "gold": 8511, "champ": "タム・ケンチ"}, {"win": 1, "durSec": 2477, "k": 4, "d": 7, "a": 16, "kp": 57, "dmgDealt": 32380, "dmgTaken": 73753, "ctrlWards": 23, "wardsPlaced": 47, "wardsKilled": 8, "cs": 33, "gold": 12746, "champ": "タム・ケンチ"}, {"win": 0, "durSec": 1382, "k": 2, "d": 3, "a": 1, "kp": 33, "dmgDealt": 8300, "dmgTaken": 13479, "ctrlWards": 0, "wardsPlaced": 6, "wardsKilled": 5, "cs": 165, "gold": 8145, "champ": "ケイトリン"}, {"win": 1, "durSec": 1670, "k": 3, "d": 4, "a": 11, "kp": 44, "dmgDealt": 18335, "dmgTaken": 15933, "ctrlWards": 2, "wardsPlaced": 9, "wardsKilled": 2, "cs": 181, "gold": 11218, "champ": "セラフィーン"}, {"win": 1, "durSec": 1153, "k": 0, "d": 3, "a": 7, "kp": 27, "dmgDealt": 7985, "dmgTaken": 10171, "ctrlWards": 0, "wardsPlaced": 6, "wardsKilled": 2, "cs": 117, "gold": 6803, "champ": "ジンクス"}, {"win": 0, "durSec": 1609, "k": 5, "d": 10, "a": 2, "kp": 54, "dmgDealt": 24201, "dmgTaken": 39555, "ctrlWards": 1, "wardsPlaced": 7, "wardsKilled": 0, "cs": 196, "gold": 11358, "champ": "ゼリ"}, {"win": 0, "durSec": 1948, "k": 6, "d": 8, "a": 5, "kp": 34, "dmgDealt": 26952, "dmgTaken": 33216, "ctrlWards": 3, "wardsPlaced": 8, "wardsKilled": 4, "cs": 236, "gold": 13506, "champ": "エズリアル"}, {"win": 1, "durSec": 2316, "k": 4, "d": 10, "a": 20, "kp": 59, "dmgDealt": 14279, "dmgTaken": 45281, "ctrlWards": 10, "wardsPlaced": 44, "wardsKilled": 4, "cs": 19, "gold": 11843, "champ": "ポッピー"}, {"win": 1, "durSec": 1536, "k": 7, "d": 3, "a": 5, "kp": 39, "dmgDealt": 18565, "dmgTaken": 16304, "ctrlWards": 0, "wardsPlaced": 6, "wardsKilled": 0, "cs": 205, "gold": 10798, "champ": "ケイトリン"}, {"win": 0, "durSec": 1295, "k": 1, "d": 7, "a": 1, "kp": 29, "dmgDealt": 6764, "dmgTaken": 18512, "ctrlWards": 0, "wardsPlaced": 4, "wardsKilled": 0, "cs": 145, "gold": 7074, "champ": "メル"}, {"win": 0, "durSec": 1184, "k": 0, "d": 9, "a": 3, "kp": 60, "dmgDealt": 7691, "dmgTaken": 23165, "ctrlWards": 0, "wardsPlaced": 3, "wardsKilled": 0, "cs": 76, "gold": 4536, "champ": "ライズ"}, {"win": 0, "durSec": 2003, "k": 2, "d": 5, "a": 4, "kp": 24, "dmgDealt": 10971, "dmgTaken": 36125, "ctrlWards": 0, "wardsPlaced": 7, "wardsKilled": 3, "cs": 201, "gold": 10238, "champ": "オーン"}, {"win": 1, "durSec": 1436, "k": 1, "d": 5, "a": 6, "kp": 29, "dmgDealt": 12691, "dmgTaken": 20733, "ctrlWards": 2, "wardsPlaced": 11, "wardsKilled": 2, "cs": 167, "gold": 7702, "champ": "アンベッサ"}, {"win": 0, "durSec": 1874, "k": 4, "d": 10, "a": 9, "kp": 48, "dmgDealt": 17811, "dmgTaken": 22578, "ctrlWards": 0, "wardsPlaced": 5, "wardsKilled": 1, "cs": 192, "gold": 11313, "champ": "シンドラ"}, {"win": 0, "durSec": 2352, "k": 5, "d": 8, "a": 12, "kp": 44, "dmgDealt": 24670, "dmgTaken": 32286, "ctrlWards": 5, "wardsPlaced": 13, "wardsKilled": 4, "cs": 258, "gold": 14507, "champ": "メル"}, {"win": 1, "durSec": 1540, "k": 3, "d": 9, "a": 9, "kp": 41, "dmgDealt": 11509, "dmgTaken": 20799, "ctrlWards": 0, "wardsPlaced": 7, "wardsKilled": 0, "cs": 136, "gold": 9488, "champ": "アッシュ"}, {"win": 0, "durSec": 2050, "k": 0, "d": 5, "a": 14, "kp": 56, "dmgDealt": 8088, "dmgTaken": 25859, "ctrlWards": 17, "wardsPlaced": 37, "wardsKilled": 11, "cs": 30, "gold": 8771, "champ": "ラカン"}, {"win": 0, "durSec": 1978, "k": 1, "d": 4, "a": 8, "kp": 47, "dmgDealt": 5623, "dmgTaken": 25231, "ctrlWards": 24, "wardsPlaced": 41, "wardsKilled": 12, "cs": 39, "gold": 9113, "champ": "カルマ"}, {"win": 1, "durSec": 1788, "k": 0, "d": 3, "a": 16, "kp": 59, "dmgDealt": 6406, "dmgTaken": 18093, "ctrlWards": 12, "wardsPlaced": 29, "wardsKilled": 9, "cs": 31, "gold": 8806, "champ": "スレッシュ"}, {"win": 1, "durSec": 1665, "k": 0, "d": 2, "a": 17, "kp": 63, "dmgDealt": 4921, "dmgTaken": 11255, "ctrlWards": 15, "wardsPlaced": 39, "wardsKilled": 13, "cs": 26, "gold": 8364, "champ": "ラカン"}, {"win": 0, "durSec": 1212, "k": 0, "d": 6, "a": 3, "kp": 60, "dmgDealt": 5551, "dmgTaken": 16988, "ctrlWards": 5, "wardsPlaced": 6, "wardsKilled": 7, "cs": 99, "gold": 5612, "champ": "ヴァイ"}, {"win": 1, "durSec": 1988, "k": 6, "d": 6, "a": 15, "kp": 51, "dmgDealt": 20267, "dmgTaken": 33419, "ctrlWards": 8, "wardsPlaced": 9, "wardsKilled": 5, "cs": 191, "gold": 0, "champ": "シン・ジャオ"}, {"win": 0, "durSec": 2205, "k": 3, "d": 8, "a": 12, "kp": 50, "dmgDealt": 23168, "dmgTaken": 73818, "ctrlWards": 5, "wardsPlaced": 7, "wardsKilled": 5, "cs": 170, "gold": 0, "champ": "タム・ケンチ"}, {"win": 0, "durSec": 2073, "k": 9, "d": 7, "a": 4, "kp": 48, "dmgDealt": 31158, "dmgTaken": 31969, "ctrlWards": 0, "wardsPlaced": 11, "wardsKilled": 11, "cs": 294, "gold": 0, "champ": "ゼリ"}, {"win": 0, "durSec": 1701, "k": 6, "d": 11, "a": 7, "kp": 46, "dmgDealt": 14598, "dmgTaken": 23282, "ctrlWards": 0, "wardsPlaced": 3, "wardsKilled": 3, "cs": 208, "gold": 0, "champ": "アッシュ"}, {"win": 0, "durSec": 1631, "k": 2, "d": 8, "a": 1, "kp": 50, "dmgDealt": 13626, "dmgTaken": 20128, "ctrlWards": 0, "wardsPlaced": 7, "wardsKilled": 1, "cs": 204, "gold": 0, "champ": "ケイトリン"}, {"win": 1, "durSec": 1947, "k": 7, "d": 5, "a": 9, "kp": 41, "dmgDealt": 36974, "dmgTaken": 43740, "ctrlWards": 3, "wardsPlaced": 6, "wardsKilled": 2, "cs": 197, "gold": 0, "champ": "アンベッサ"}, {"win": 1, "durSec": 1818, "k": 3, "d": 7, "a": 14, "kp": 55, "dmgDealt": 18446, "dmgTaken": 58522, "ctrlWards": 1, "wardsPlaced": 4, "wardsKilled": 8, "cs": 148, "gold": 0, "champ": "タム・ケンチ"}, {"win": 1, "durSec": 1198, "k": 9, "d": 0, "a": 2, "kp": 44, "dmgDealt": 12890, "dmgTaken": 10393, "ctrlWards": 1, "wardsPlaced": 6, "wardsKilled": 3, "cs": 161, "gold": 0, "champ": "ケイトリン"}, {"win": 0, "durSec": 1467, "k": 2, "d": 7, "a": 4, "kp": 38, "dmgDealt": 5152, "dmgTaken": 22427, "ctrlWards": 11, "wardsPlaced": 27, "wardsKilled": 8, "cs": 30, "gold": 0, "champ": "スレッシュ"}, {"win": 1, "durSec": 2980, "k": 15, "d": 6, "a": 25, "kp": 66, "dmgDealt": 47922, "dmgTaken": 126113, "ctrlWards": 1, "wardsPlaced": 4, "wardsKilled": 8, "cs": 213, "gold": 0, "champ": "タム・ケンチ"}, {"win": 0, "durSec": 1955, "k": 6, "d": 5, "a": 11, "kp": 57, "dmgDealt": 23671, "dmgTaken": 29373, "ctrlWards": 2, "wardsPlaced": 6, "wardsKilled": 2, "cs": 269, "gold": 0, "champ": "ゼリ"}, {"win": 0, "durSec": 1115, "k": 4, "d": 6, "a": 2, "kp": 46, "dmgDealt": 8603, "dmgTaken": 11687, "ctrlWards": 0, "wardsPlaced": 4, "wardsKilled": 1, "cs": 131, "gold": 0, "champ": "カイ＝サ"}, {"win": 0, "durSec": 1450, "k": 8, "d": 5, "a": 9, "kp": 63, "dmgDealt": 23249, "dmgTaken": 21611, "ctrlWards": 0, "wardsPlaced": 6, "wardsKilled": 2, "cs": 180, "gold": 0, "champ": "メル"}, {"win": 1, "durSec": 2083, "k": 9, "d": 6, "a": 19, "kp": 78, "dmgDealt": 27682, "dmgTaken": 23362, "ctrlWards": 0, "wardsPlaced": 4, "wardsKilled": 9, "cs": 233, "gold": 0, "champ": "セナ"}, {"win": 1, "durSec": 2118, "k": 13, "d": 6, "a": 13, "kp": 53, "dmgDealt": 33799, "dmgTaken": 31546, "ctrlWards": 0, "wardsPlaced": 5, "wardsKilled": 3, "cs": 292, "gold": 0, "champ": "ザヤ"}, {"win": 1, "durSec": 1870, "k": 9, "d": 6, "a": 12, "kp": 70, "dmgDealt": 32018, "dmgTaken": 28423, "ctrlWards": 1, "wardsPlaced": 6, "wardsKilled": 5, "cs": 229, "gold": 0, "champ": "ゼリ"}, {"win": 1, "durSec": 964, "k": 6, "d": 2, "a": 2, "kp": 53, "dmgDealt": 9465, "dmgTaken": 12869, "ctrlWards": 1, "wardsPlaced": 3, "wardsKilled": 2, "cs": 121, "gold": 0, "champ": "ゼリ"}, {"win": 0, "durSec": 1904, "k": 6, "d": 6, "a": 12, "kp": 75, "dmgDealt": 20328, "dmgTaken": 33014, "ctrlWards": 9, "wardsPlaced": 9, "wardsKilled": 4, "cs": 152, "gold": 0, "champ": "ポッピー"}, {"win": 1, "durSec": 1913, "k": 19, "d": 7, "a": 9, "kp": 80, "dmgDealt": 43429, "dmgTaken": 30851, "ctrlWards": 1, "wardsPlaced": 6, "wardsKilled": 3, "cs": 268, "gold": 0, "champ": "ゼリ"}, {"win": 1, "durSec": 982, "k": 3, "d": 2, "a": 1, "kp": 24, "dmgDealt": 12404, "dmgTaken": 11371, "ctrlWards": 0, "wardsPlaced": 3, "wardsKilled": 0, "cs": 143, "gold": 0, "champ": "ゼリ"}, {"win": 1, "durSec": 2000, "k": 16, "d": 9, "a": 8, "kp": 59, "dmgDealt": 56607, "dmgTaken": 30843, "ctrlWards": 1, "wardsPlaced": 5, "wardsKilled": 0, "cs": 263, "gold": 0, "champ": "ゼリ"}, {"win": 0, "durSec": 1720, "k": 3, "d": 6, "a": 6, "kp": 45, "dmgDealt": 14851, "dmgTaken": 21021, "ctrlWards": 1, "wardsPlaced": 5, "wardsKilled": 5, "cs": 245, "gold": 0, "champ": "アッシュ"}, {"win": 1, "durSec": 1488, "k": 8, "d": 6, "a": 9, "kp": 49, "dmgDealt": 20491, "dmgTaken": 17082, "ctrlWards": 0, "wardsPlaced": 7, "wardsKilled": 2, "cs": 151, "gold": 0, "champ": "アッシュ"}, {"win": 0, "durSec": 1637, "k": 10, "d": 4, "a": 10, "kp": 83, "dmgDealt": 21684, "dmgTaken": 26023, "ctrlWards": 1, "wardsPlaced": 8, "wardsKilled": 1, "cs": 222, "gold": 0, "champ": "アッシュ"}, {"win": 1, "durSec": 1169, "k": 9, "d": 2, "a": 2, "kp": 58, "dmgDealt": 14526, "dmgTaken": 18564, "ctrlWards": 1, "wardsPlaced": 9, "wardsKilled": 1, "cs": 151, "gold": 0, "champ": "ゼリ"}, {"win": 1, "durSec": 2159, "k": 2, "d": 9, "a": 20, "kp": 61, "dmgDealt": 17066, "dmgTaken": 37030, "ctrlWards": 24, "wardsPlaced": 58, "wardsKilled": 14, "cs": 35, "gold": 0, "champ": "カミール"}, {"win": 1, "durSec": 1808, "k": 13, "d": 6, "a": 7, "kp": 67, "dmgDealt": 34724, "dmgTaken": 32299, "ctrlWards": 3, "wardsPlaced": 9, "wardsKilled": 5, "cs": 265, "gold": 0, "champ": "ゼリ"}, {"win": 1, "durSec": 912, "k": 7, "d": 0, "a": 3, "kp": 83, "dmgDealt": 8376, "dmgTaken": 7054, "ctrlWards": 0, "wardsPlaced": 3, "wardsKilled": 0, "cs": 131, "gold": 0, "champ": "アッシュ"}, {"win": 1, "durSec": 1191, "k": 8, "d": 2, "a": 2, "kp": 30, "dmgDealt": 8949, "dmgTaken": 19417, "ctrlWards": 6, "wardsPlaced": 9, "wardsKilled": 2, "cs": 104, "gold": 0, "champ": "シン・ジャオ"}, {"win": 0, "durSec": 1780, "k": 6, "d": 12, "a": 2, "kp": 44, "dmgDealt": 22159, "dmgTaken": 27181, "ctrlWards": 1, "wardsPlaced": 8, "wardsKilled": 2, "cs": 205, "gold": 0, "champ": "ケイトリン"}, {"win": 1, "durSec": 1744, "k": 9, "d": 5, "a": 10, "kp": 54, "dmgDealt": 17846, "dmgTaken": 18014, "ctrlWards": 2, "wardsPlaced": 8, "wardsKilled": 2, "cs": 185, "gold": 0, "champ": "アッシュ"}, {"win": 1, "durSec": 1692, "k": 4, "d": 4, "a": 9, "kp": 30, "dmgDealt": 8505, "dmgTaken": 27854, "ctrlWards": 5, "wardsPlaced": 9, "wardsKilled": 2, "cs": 168, "gold": 0, "champ": "ヴァイ"}, {"win": 1, "durSec": 2247, "k": 4, "d": 6, "a": 15, "kp": 53, "dmgDealt": 22489, "dmgTaken": 28338, "ctrlWards": 4, "wardsPlaced": 14, "wardsKilled": 6, "cs": 278, "gold": 0, "champ": "メル"}, {"win": 1, "durSec": 1823, "k": 6, "d": 3, "a": 20, "kp": 93, "dmgDealt": 25063, "dmgTaken": 53711, "ctrlWards": 2, "wardsPlaced": 5, "wardsKilled": 4, "cs": 164, "gold": 0, "champ": "タム・ケンチ"}]
+# -*- coding: utf-8 -*-
+"""
+LoL 勝率要因分析サイト
+Riot ID (ゲーム名#タグ) から直近のソロランク試合を取得し、
+重回帰分析で勝率に効いているスタッツを特定する。AIは不使用(純粋な統計計算)。
+"""
+import os
+import json
+import time
+import asyncio
+from pathlib import Path
+
+import httpx
+import numpy as np
+import pandas as pd
+import statsmodels.api as sm
+from fastapi import FastAPI, HTTPException, Query
+from fastapi.staticfiles import StaticFiles
+from fastapi.responses import FileResponse
+
+RIOT_API_KEY = os.environ.get("RIOT_API_KEY", "")
+BASE_DIR = Path(__file__).parent
+
+# プラットフォーム → リージョナルルーティング
+REGION_CLUSTER = {
+    "jp1": "asia", "kr": "asia",
+    "na1": "americas", "br1": "americas", "la1": "americas", "la2": "americas",
+    "euw1": "europe", "eun1": "europe", "tr1": "europe", "ru": "europe",
+    "oc1": "sea", "ph2": "sea", "sg2": "sea", "th2": "sea", "tw2": "sea", "vn2": "sea",
+}
+
+app = FastAPI(title="LoL WinRate Analyzer")
+
+# 簡易キャッシュ {key: (timestamp, data)}
+_cache: dict = {}
+CACHE_TTL = 600
+
+
+def cache_get(key):
+    v = _cache.get(key)
+    if v and time.time() - v[0] < CACHE_TTL:
+        return v[1]
+    return None
+
+
+def cache_set(key, data):
+    _cache[key] = (time.time(), data)
+
+
+async def riot_get(client: httpx.AsyncClient, url: str):
+    r = await client.get(url, headers={"X-Riot-Token": RIOT_API_KEY})
+    if r.status_code == 429:
+        retry = int(r.headers.get("Retry-After", "10"))
+        await asyncio.sleep(min(retry, 30))
+        r = await client.get(url, headers={"X-Riot-Token": RIOT_API_KEY})
+    if r.status_code == 404:
+        raise HTTPException(404, "プレイヤーまたは試合が見つかりません。名前とタグ、地域を確認してください。")
+    if r.status_code in (401, 403):
+        raise HTTPException(502, "Riot APIキーが無効か期限切れです(開発用キーは24時間で失効)。")
+    r.raise_for_status()
+    return r.json()
+
+
+async def fetch_games(game_name: str, tag_line: str, platform: str, count: int):
+    cluster = REGION_CLUSTER.get(platform, "asia")
+    async with httpx.AsyncClient(timeout=15) as client:
+        acct = await riot_get(
+            client,
+            f"https://{cluster}.api.riotgames.com/riot/account/v1/accounts/by-riot-id/{game_name}/{tag_line}",
+        )
+        puuid = acct["puuid"]
+        ids = await riot_get(
+            client,
+            f"https://{cluster}.api.riotgames.com/lol/match/v5/matches/by-puuid/{puuid}/ids?queue=420&start=0&count={count}",
+        )
+        games = []
+        for mid in ids:
+            m = await riot_get(client, f"https://{cluster}.api.riotgames.com/lol/match/v5/matches/{mid}")
+            info = m["info"]
+            p = next(x for x in info["participants"] if x["puuid"] == puuid)
+            ch = p.get("challenges", {})
+            games.append({
+                "win": 1 if p["win"] else 0,
+                "durSec": info["gameDuration"],
+                "k": p["kills"], "d": p["deaths"], "a": p["assists"],
+                "kp": round(ch.get("killParticipation", 0) * 100),
+                "dmgDealt": p["totalDamageDealtToChampions"],
+                "dmgTaken": p["totalDamageTaken"],
+                "gold": p["goldEarned"],
+                "cs": p["totalMinionsKilled"] + p["neutralMinionsKilled"],
+                "visionScore": p["visionScore"],
+                "ctrlWards": p.get("visionWardsBoughtInGame", 0),
+                "wardsPlaced": p.get("wardsPlaced", 0),
+                "wardsKilled": p.get("wardsKilled", 0),
+                "champ": p["championName"],
+            })
+            await asyncio.sleep(0.06)  # レート制限対策
+        return games
+
+
+LABELS = {
+    "k": "キル", "d": "デス", "a": "アシスト", "kp": "キル関与率",
+    "csMin": "分間CS", "dmgMin": "与ダメージ/分", "dmgTakenMin": "被ダメージ/分",
+    "goldMin": "ゴールド/分", "visionMin": "視界スコア/分",
+    "ctrlWards": "コントロールワード", "wardsPlaced": "ワード設置数",
+    "wardsKilled": "ワード破壊数", "durMin": "試合時間(分)",
+}
+
+
+def analyze(games: list) -> dict:
+    df = pd.DataFrame(games)
+    df = df[df.durSec >= 300].copy()  # リメイク除外
+    df["win"] = df.win.astype(int)
+    if len(df) < 20:
+        raise HTTPException(400, f"分析には最低20試合必要です(現在 {len(df)} 試合)。")
+    df["durMin"] = df.durSec / 60
+    df["csMin"] = (df.cs / df.durMin).round(2)
+    df["dmgMin"] = df.dmgDealt / df.durMin
+    df["dmgTakenMin"] = df.dmgTaken / df.durMin
+    if "gold" in df.columns and (df.gold > 0).all():
+        df["goldMin"] = df.gold / df.durMin
+    if "visionScore" in df.columns:
+        df["visionMin"] = df.visionScore / df.durMin
+
+    feats = [f for f in ["k", "d", "a", "kp", "csMin", "dmgMin", "dmgTakenMin",
+                         "goldMin", "visionMin", "ctrlWards", "wardsPlaced",
+                         "wardsKilled", "durMin"] if f in df.columns]
+    feats = [f for f in feats if df[f].std() > 0]
+
+    X = df[feats]
+    Xz = sm.add_constant((X - X.mean()) / X.std())
+    model = sm.OLS(df.win, Xz).fit(cov_type="HC1")
+    raw = sm.OLS(df.win, sm.add_constant(X)).fit(cov_type="HC1")
+
+    coefs = [
+        {"stat": f, "label": LABELS.get(f, f),
+         "coef": round(float(model.params[f]), 4),
+         "p": round(float(model.pvalues[f]), 4),
+         "rawCoef": round(float(raw.params[f]), 5),
+         "corr": round(float(df[f].corr(df.win)), 3)}
+        for f in feats
+    ]
+    coefs.sort(key=lambda c: -c["coef"])
+
+    death_buckets = []
+    for lo, hi, label in [(0, 3, "0〜3"), (4, 6, "4〜6"), (7, 9, "7〜9"), (10, 99, "10以上")]:
+        sub = df[(df.d >= lo) & (df.d <= hi)]
+        if len(sub):
+            death_buckets.append({"bucket": label, "winRate": round(sub.win.mean() * 100, 1), "games": len(sub)})
+
+    champs = (df.groupby("champ")["win"].agg(["count", "mean"]).reset_index()
+              .query("count >= 3").sort_values("mean", ascending=False))
+    champ_table = [{"champ": r["champ"], "games": int(r["count"]), "winRate": round(r["mean"] * 100, 1)}
+                   for _, r in champs.iterrows()]
+
+    sig = [c for c in coefs if c["p"] < 0.05]
+    top_pos = [c for c in sig if c["coef"] > 0][:3]
+    top_neg = sorted([c for c in sig if c["coef"] < 0], key=lambda c: c["coef"])[:3]
+    advice = build_advice(df, coefs)
+
+    return {
+        "n": len(df),
+        "wins": int(df.win.sum()),
+        "winRate": round(df.win.mean() * 100, 1),
+        "r2": round(float(model.rsquared), 3),
+        "coefs": coefs,
+        "topPositive": top_pos,
+        "topNegative": top_neg,
+        "deathBuckets": death_buckets,
+        "champs": champ_table,
+        "advice": advice,
+        "avgWin": df[df.win == 1][["k", "d", "a", "csMin"]].mean().round(2).to_dict(),
+        "avgLoss": df[df.win == 0][["k", "d", "a", "csMin"]].mean().round(2).to_dict(),
+    }
+
+
+def build_advice(df, coefs) -> list:
+    """ルールベースの改善アドバイス生成(AI不使用)"""
+    adv = []
+    c = {x["stat"]: x for x in coefs}
+
+    d = c.get("d")
+    if d and d["p"] < 0.05 and d["coef"] < 0:
+        pp = abs(round(d["rawCoef"] * 100, 1))
+        low = df[df.d <= 6].win.mean() * 100
+        high = df[df.d >= 7].win.mean() * 100 if len(df[df.d >= 7]) else None
+        msg = f"デスを1減らすごとに勝率約{pp}ポイント上昇の計算。6デス以下の試合は勝率{low:.0f}%"
+        if high is not None:
+            msg += f"、7デス以上では{high:.0f}%"
+        adv.append({"title": "デスを減らす(最優先)", "detail": msg + "。欲張った延命ファイトと単独行動を見直しましょう。"})
+
+    a = c.get("a")
+    if a and a["p"] < 0.05 and a["coef"] > 0:
+        adv.append({"title": "生存してファイトに参加し続ける",
+                    "detail": f"アシスト1つで勝率約{abs(round(a['rawCoef']*100,1))}ポイント上昇。デスを抑えつつ集団戦への参加率を上げるのが最も効率的です。"})
+
+    cs = c.get("csMin")
+    if cs and cs["p"] >= 0.05:
+        adv.append({"title": "CSを追いすぎない",
+                    "detail": "分間CSは勝敗と統計的に有意な関係がありません。危険なサイドレーンでのファーム継続はリスクに見合いません。"})
+    elif cs and cs["p"] < 0.05 and cs["coef"] > 0:
+        adv.append({"title": "レーニングを磨く",
+                    "detail": f"分間CS+1で勝率約{abs(round(cs['rawCoef']*100,1))}ポイント上昇。15分までのCS精度を重点練習しましょう。"})
+
+    v = c.get("visionMin")
+    if v and v["p"] < 0.05 and v["coef"] > 0:
+        adv.append({"title": "視界を制する",
+                    "detail": "視界スコアが勝率に有意にプラス。リコールごとのコントロールワード購入を徹底しましょう。"})
+
+    dur = c.get("durMin")
+    if dur and dur["p"] < 0.05 and dur["coef"] < 0:
+        adv.append({"title": "リードしたら試合を畳む",
+                    "detail": "同条件なら試合が長引くほど負けに傾く傾向。有利な時間帯にオブジェクトで決着を付けに行きましょう。"})
+
+    best = [x for x in df.groupby("champ")["win"].agg(["count", "mean"]).reset_index().to_dict("records") if x["count"] >= 5]
+    if best:
+        b = max(best, key=lambda x: x["mean"])
+        w = min(best, key=lambda x: x["mean"])
+        if b["mean"] - w["mean"] > 0.2:
+            adv.append({"title": "チャンピオンプールを絞る",
+                        "detail": f"{b['champ']}は{b['count']}戦勝率{b['mean']*100:.0f}%、一方{w['champ']}は{w['count']}戦{w['mean']*100:.0f}%。得意チャンピオンに集中するのが近道です。"})
+    return adv
+
+
+@app.get("/api/analyze")
+async def api_analyze(
+    riotId: str = Query("", description="ゲーム名#タグ 例: ok0gekeN#0603"),
+    region: str = Query("jp1"),
+    count: int = Query(50, ge=20, le=95),
+    demo: bool = Query(False),
+):
+    if demo:
+        demo_file = BASE_DIR / "demo_games.json"
+        raw = json.loads(demo_file.read_text(encoding="utf-8"))
+        result = analyze(raw)
+        result["player"] = "デモデータ (ok0gekeN#0603 直近100試合)"
+        return result
+
+    if not RIOT_API_KEY:
+        raise HTTPException(503, "サーバーにRIOT_API_KEYが設定されていません。デモモードをお試しください。")
+    if "#" not in riotId:
+        raise HTTPException(400, "Riot IDは「ゲーム名#タグ」の形式で入力してください。")
+    game_name, tag_line = riotId.split("#", 1)
+
+    key = (riotId.lower(), region, count)
+    cached = cache_get(key)
+    if cached:
+        return cached
+
+    games = await fetch_games(game_name.strip(), tag_line.strip(), region, count)
+    result = analyze(games)
+    result["player"] = riotId
+    cache_set(key, result)
+    return result
+
+
+@app.get("/")
+async def index():
+    return FileResponse(BASE_DIR / "static" / "index.html")
+
+
+app.mount("/static", StaticFiles(directory=BASE_DIR / "static"), name="static")
