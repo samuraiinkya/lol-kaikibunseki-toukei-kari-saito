@@ -1,6 +1,208 @@
-fastapi>=0.110
-uvicorn>=0.27
-httpx>=0.27
-pandas>=2.0
-numpy>=1.26
-statsmodels>=0.14
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>LoL 勝率要因アナライザー</title>
+<script src="https://cdn.jsdelivr.net/npm/chart.js@4.4.1/dist/chart.umd.min.js"></script>
+<style>
+  :root{--bg:#0f1523;--card:#1a2332;--border:#2a3548;--text:#e6ecf5;--sub:#8fa0b8;--blue:#4a8fe8;--red:#e05555;--gold:#d4a94e}
+  *{box-sizing:border-box;margin:0;padding:0}
+  body{background:var(--bg);color:var(--text);font-family:"Hiragino Sans","Yu Gothic","Meiryo",sans-serif;line-height:1.6}
+  .wrap{max-width:960px;margin:0 auto;padding:24px 16px}
+  h1{font-size:1.5rem;margin-bottom:4px}
+  .sub{color:var(--sub);font-size:.85rem;margin-bottom:20px}
+  .card{background:var(--card);border:1px solid var(--border);border-radius:12px;padding:20px;margin-bottom:16px}
+  .searchRow{display:flex;gap:8px;flex-wrap:wrap}
+  input,select,button{font-size:1rem;border-radius:8px;border:1px solid var(--border);background:#0d1320;color:var(--text);padding:10px 14px}
+  input{flex:1;min-width:200px}
+  button{background:var(--blue);border:none;cursor:pointer;font-weight:700}
+  button:hover{opacity:.9}
+  button.ghost{background:transparent;border:1px solid var(--border);color:var(--sub)}
+  .err{color:var(--red);margin-top:10px;display:none}
+  .loading{display:none;color:var(--sub);margin-top:10px}
+  #result{display:none}
+  .statRow{display:flex;gap:16px;flex-wrap:wrap;margin-bottom:4px}
+  .big{font-size:2rem;font-weight:800}
+  .label{color:var(--sub);font-size:.8rem}
+  h2{font-size:1.1rem;margin-bottom:12px;border-left:4px solid var(--blue);padding-left:10px}
+  .conclusion{border-left-color:var(--gold)}
+  .conclusion p{font-size:1.05rem}
+  .grid2{display:grid;grid-template-columns:1fr 1fr;gap:16px}
+  @media(max-width:720px){.grid2{grid-template-columns:1fr}}
+  table{width:100%;border-collapse:collapse;font-size:.9rem}
+  th,td{padding:6px 10px;text-align:left;border-bottom:1px solid var(--border)}
+  th{color:var(--sub);font-weight:600}
+  .pos{color:var(--blue)} .neg{color:var(--red)}
+  .advice{margin-bottom:12px}
+  .advice b{color:var(--gold)}
+  .note{color:var(--sub);font-size:.78rem;margin-top:12px}
+  canvas{max-height:420px}
+</style>
+</head>
+<body>
+<div class="wrap">
+  <h1>LoL 勝率要因アナライザー</h1>
+  <div class="sub">Riot ID を入力すると直近のソロランク戦績を重回帰分析し、勝率に効いているスタッツを特定します(AI不使用・統計計算のみ)</div>
+
+  <div class="card">
+    <div class="searchRow">
+      <input id="riotId" placeholder="ゲーム名#タグ">
+      <select id="region">
+        <option value="jp1" selected>日本 (JP)</option>
+        <option value="kr">韓国 (KR)</option>
+        <option value="na1">北米 (NA)</option>
+        <option value="euw1">西欧 (EUW)</option>
+        <option value="eun1">北東欧 (EUNE)</option>
+        <option value="oc1">オセアニア (OCE)</option>
+        <option value="br1">ブラジル (BR)</option>
+      </select>
+      <select id="count">
+        <option value="30">30試合</option>
+        <option value="50" selected>50試合</option>
+        <option value="80">80試合</option>
+        <option value="95">95試合</option>
+      </select>
+      <button onclick="run(false)">分析する</button>
+      <button class="ghost" onclick="run(true)">デモを見る</button>
+    </div>
+    <div class="err" id="err"></div>
+    <div class="loading" id="loading">試合データを取得中... (試合数によって30秒〜1分ほどかかります)</div>
+  </div>
+
+  <div id="result">
+    <div class="card">
+      <div class="statRow">
+        <div><div class="big" id="player" style="font-size:1.2rem"></div><div class="label">プレイヤー</div></div>
+        <div><div class="big" id="wr"></div><div class="label">勝率 (<span id="record"></span>)</div></div>
+        <div><div class="big" id="r2"></div><div class="label">モデル説明力 R²</div></div>
+      </div>
+    </div>
+
+    <div class="card">
+      <h2 class="conclusion">結論:最優先で直すべきスタッツ</h2>
+      <p id="conclusion"></p>
+    </div>
+
+    <div class="card">
+      <h2>勝敗への影響度(標準化偏回帰係数)</h2>
+      <canvas id="coefChart"></canvas>
+      <div class="note">濃い色 = 統計的に有意 (p&lt;0.05)。係数は「そのスタッツが1標準偏差変化したときの勝率変化」。</div>
+    </div>
+
+    <div class="grid2">
+      <div class="card">
+        <h2>デス数別の勝率</h2>
+        <canvas id="deathChart"></canvas>
+      </div>
+      <div class="card">
+        <h2>チャンピオン別勝率 (3戦以上)</h2>
+        <table id="champTable"><thead><tr><th>チャンピオン</th><th>試合数</th><th>勝率</th></tr></thead><tbody></tbody></table>
+      </div>
+    </div>
+
+    <div class="grid2">
+      <div class="card">
+        <h2>プラス要因 トップ3</h2>
+        <table id="posTable"><thead><tr><th>スタッツ</th><th>係数</th><th>P値</th></tr></thead><tbody></tbody></table>
+      </div>
+      <div class="card">
+        <h2>マイナス要因 トップ3</h2>
+        <table id="negTable"><thead><tr><th>スタッツ</th><th>係数</th><th>P値</th></tr></thead><tbody></tbody></table>
+      </div>
+    </div>
+
+    <div class="card">
+      <h2>改善アドバイス</h2>
+      <div id="advice"></div>
+      <div class="note">※ スタッツと勝敗は相互に影響するため、係数は因果ではなく傾向として解釈してください。</div>
+    </div>
+  </div>
+</div>
+
+<script>
+let charts = {};
+
+async function run(demo){
+  const err=document.getElementById('err'), loading=document.getElementById('loading'), result=document.getElementById('result');
+  err.style.display='none'; result.style.display='none'; loading.style.display='block';
+  try{
+    let url;
+    if(demo){ url='/api/analyze?demo=1'; }
+    else{
+      const id=document.getElementById('riotId').value.trim();
+      if(!id.includes('#')) throw new Error('「ゲーム名#タグ」の形式で入力してください');
+      url=`/api/analyze?riotId=${encodeURIComponent(id)}&region=${document.getElementById('region').value}&count=${document.getElementById('count').value}`;
+    }
+    const res=await fetch(url);
+    const data=await res.json();
+    if(!res.ok) throw new Error(data.detail || 'エラーが発生しました');
+    render(data);
+    result.style.display='block';
+  }catch(e){ err.textContent=e.message; err.style.display='block'; }
+  finally{ loading.style.display='none'; }
+}
+
+function render(d){
+  document.getElementById('player').textContent=d.player;
+  document.getElementById('wr').textContent=d.winRate+'%';
+  document.getElementById('record').textContent=`${d.wins}勝${d.n-d.wins}敗 / ${d.n}試合`;
+  document.getElementById('r2').textContent=d.r2;
+
+  // 結論文(ルールベース)
+  const worst=d.topNegative.find(c=>c.stat!=='durMin'&&c.stat!=='kp'), best=d.topPositive[0];
+  let text='';
+  if(worst){
+    text=`最優先は「${worst.label}」の改善。${worst.label}を減らす1単位ごとに勝率が約${Math.abs(Math.round(worst.rawCoef*1000)/10)}ポイント変わる計算です。`;
+  }else if(best){
+    text=`最も勝率に効いているのは「${best.label}」。1単位の改善で勝率が約${Math.abs(Math.round(best.rawCoef*1000)/10)}ポイント上がる計算です。`;
+  }else{
+    text='統計的に有意な単独要因は検出されませんでした。試合数を増やして再分析してください。';
+  }
+  document.getElementById('conclusion').textContent=text;
+
+  // 係数チャート
+  const sorted=[...d.coefs].sort((a,b)=>b.coef-a.coef);
+  mkChart('coefChart','bar',{
+    labels:sorted.map(c=>c.label),
+    datasets:[{data:sorted.map(c=>c.coef),
+      backgroundColor:sorted.map(c=>{
+        const sig=c.p<0.05;
+        return c.coef>=0 ? (sig?'#4a8fe8':'rgba(74,143,232,.35)') : (sig?'#e05555':'rgba(224,85,85,.35)');
+      })}]},
+    {indexAxis:'y',plugins:{legend:{display:false},tooltip:{callbacks:{label:ctx=>{
+      const c=sorted[ctx.dataIndex]; return `係数 ${c.coef} / p=${c.p} / 相関 ${c.corr}`;}}}},
+     scales:{x:{grid:{color:'#2a3548'},ticks:{color:'#8fa0b8'}},y:{grid:{display:false},ticks:{color:'#e6ecf5'}}}});
+
+  // デスチャート
+  mkChart('deathChart','bar',{
+    labels:d.deathBuckets.map(b=>b.bucket+'デス'),
+    datasets:[{data:d.deathBuckets.map(b=>b.winRate),
+      backgroundColor:['#4a8fe8','#7fa8e0','#e09a9a','#e05555']}]},
+    {plugins:{legend:{display:false},tooltip:{callbacks:{label:ctx=>`勝率 ${ctx.raw}% (${d.deathBuckets[ctx.dataIndex].games}試合)`}}},
+     scales:{y:{min:0,max:100,grid:{color:'#2a3548'},ticks:{color:'#8fa0b8',callback:v=>v+'%'}},x:{grid:{display:false},ticks:{color:'#e6ecf5'}}}});
+
+  fillTable('posTable', d.topPositive.map(c=>[c.label, '+'+c.coef, pFmt(c.p)]), 'pos');
+  fillTable('negTable', d.topNegative.map(c=>[c.label, c.coef, pFmt(c.p)]), 'neg');
+  fillTable('champTable', d.champs.map(c=>[c.champ, c.games, c.winRate+'%']));
+
+  document.getElementById('advice').innerHTML =
+    d.advice.map(a=>`<div class="advice"><b>◆ ${a.title}</b><br>${a.detail}</div>`).join('');
+}
+
+function pFmt(p){ return p<0.001 ? 'p<0.001' : 'p='+p; }
+
+function fillTable(id, rows, cls){
+  const tb=document.querySelector('#'+id+' tbody');
+  tb.innerHTML=rows.length? rows.map(r=>`<tr>${r.map((c,i)=>`<td class="${i===1&&cls?cls:''}">${c}</td>`).join('')}</tr>`).join('')
+    : '<tr><td colspan="3" style="color:#8fa0b8">該当なし</td></tr>';
+}
+
+function mkChart(id,type,data,options){
+  if(charts[id]) charts[id].destroy();
+  charts[id]=new Chart(document.getElementById(id),{type,data,options:{responsive:true,...options}});
+}
+</script>
+</body>
+</html>
+       
