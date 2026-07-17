@@ -1,0 +1,64 @@
+# LoL 勝率要因アナライザー
+
+Riot ID(ゲーム名#タグ)を入力すると、Riot公式APIから直近のソロランク試合を取得し、
+重回帰分析で「勝率に最も効いているスタッツ」を特定して改善アドバイスを表示するWebサイトです。
+AIは使わず、統計計算(最小二乗法)のみで動きます。
+
+## 構成
+
+```
+lol-analyzer/
+├── main.py            # バックエンド (FastAPI) : Riot API取得 + 重回帰分析
+├── static/index.html  # フロントエンド : 入力フォーム + グラフ (Chart.js)
+├── demo_games.json    # デモ用データ (APIキーなしで動作確認できる)
+├── requirements.txt   # 依存ライブラリ
+└── render.yaml        # Render公開用設定
+```
+
+## 1. Riot APIキーの取得(無料・5分)
+
+1. https://developer.riotgames.com を開き、Riotアカウントでログイン
+2. トップページの「DEVELOPMENT API KEY」をコピー(`RGAPI-` で始まる文字列)
+3. 注意: 開発用キーは**24時間で失効**します。失効したら同じページで「REGENERATE API KEY」を押すだけで再発行できます
+4. 常時公開したい場合は、同サイトで「Personal API Key」を申請すると失効しないキーがもらえます(簡単な用途説明を書くだけ。数日で承認されることが多い)
+
+## 2. ローカルで動かす
+
+```bash
+cd lol-analyzer
+pip install -r requirements.txt
+
+# Windows (PowerShell)
+$env:RIOT_API_KEY="RGAPI-xxxxxxxx"
+python -m uvicorn main:app --port 8000
+
+# Mac / Linux
+RIOT_API_KEY="RGAPI-xxxxxxxx" python -m uvicorn main:app --port 8000
+```
+
+ブラウザで http://localhost:8000 を開く。
+APIキーなしでも「デモを見る」ボタンで動作確認できます。
+
+## 3. 公開する (Render・無料枠)
+
+1. このフォルダをGitHubリポジトリにアップロードする
+2. https://render.com にサインアップ(GitHubアカウントでログイン可能)
+3. 「New +」→「Web Service」→ リポジトリを選択(render.yamlが自動認識される)
+4. 環境変数 `RIOT_API_KEY` にAPIキーを入力して「Create」
+5. 数分で `https://あなたのアプリ名.onrender.com` で公開されます
+
+※ 無料枠はアクセスがないとスリープし、初回アクセスに1分ほどかかります。
+※ 公開サイトとして不特定多数に使わせる場合はPersonal/Production APIキーを使い、
+   Riotの利用規約(レート制限・「Riot Gamesは本アプリを承認していません」の表記)に従ってください。
+
+## 分析の中身(AI不使用)
+
+- 目的変数: 勝敗(1/0)、説明変数: キル/デス/アシスト/キル関与率/分間CS/与・被ダメージ毎分/ゴールド毎分/視界スコア毎分/ワード類/試合時間
+- statsmodelsのOLS(頑健標準誤差HC1)で標準化偏回帰係数とP値を計算
+- リメイク(5分未満)は自動除外、最低20試合必要
+- アドバイス文はP値と係数に基づくルールベース生成
+
+## 制限事項
+
+- 開発用APIキーのレート制限は約100リクエスト/2分。1回の分析で「試合数+2」リクエストを使うため、95試合分析を連続実行すると制限に当たります(自動で待機・リトライします)
+- 同じ検索は10分間キャッシュされます
